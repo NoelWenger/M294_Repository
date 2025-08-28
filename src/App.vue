@@ -1,7 +1,8 @@
 <script setup lang="ts">
 // import HelloWorld from './components/HelloWorld.vue'
 //import StartupNameGenerator from "./StartupNameGenerator.vue";
-import Weatherstation from "./Weatherstation.vue";
+//import Weatherstation from "./Weatherstation.vue";
+import Bitcoin from "./Bitcoin.vue";
 </script>
 
 <template>
@@ -15,7 +16,8 @@ import Weatherstation from "./Weatherstation.vue";
   </div> -->
   <!-- <HelloWorld msg="Vite + Vue" /> -->
   <!-- <StartupNameGenerator/> -->
-  <Weatherstation />
+  <!-- <Weatherstation /> -->
+  <Bitcoin />
 </template>
 
 <style scoped>
